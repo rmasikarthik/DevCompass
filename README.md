@@ -2,7 +2,7 @@
 
 > **Your AI-Powered Guide to Learning and Mastering Code.**
 
-DevCompass is an open-source, AI-powered programming learning platform designed to act as a personal trainer for developers. It helps learners understand concepts, practice with real code, interpret errors, and build lasting programming skills through step-by-step, AI-guided learning.
+DevCompass is an AI-powered programming learning platform designed to act as a personal trainer for developers. It helps learners understand concepts, practice with real code, interpret errors, and build lasting programming skills through step-by-step, AI-guided learning.
 
 ## What we're building
 
@@ -62,4 +62,4 @@ The architecture is intended to make additional languages and providers additive
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+No license has been declared yet. All rights are reserved by the project owner unless and until a license is added.
